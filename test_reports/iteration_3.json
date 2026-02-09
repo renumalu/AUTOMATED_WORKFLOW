@@ -1,0 +1,38 @@
+{
+  "summary": "Advanced Features Testing completed. Verified autonomic repair functionality with chaos activation (2000ms latency), automatic chaos disabling, and Context Recalled sections. Gemini API quota limitations prevented full AI reasoning cycle but core self-healing mechanisms are working correctly.",
+  "backend_issues": {
+    "critical_bugs": [],
+    "flaky_endpoints": [
+      {
+        "endpoint": "Gemini API",
+        "failure_rate": "100% (quota exceeded)",
+        "symptoms": "429 Rate Limit Error - 20 requests per day limit reached",
+        "workaround": "System falls back to basic behavior when AI reasoning fails",
+        "impact": "Prevents thinking level escalation and REPAIR signatures but autonomic healing still works"
+      }
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "passed_tests": [
+    "✅ Chaos activation with 2000ms latency and 50% error rate",
+    "✅ Chaos automatic disabling (autonomic repair working)",
+    "✅ Context Recalled sections visible in thought cards",
+    "✅ Backend APIs responding correctly (6/6 endpoints working)",
+    "✅ Frontend dashboard loading and updating in real-time",
+    "✅ Chaos panel controls functional (sliders, toggle, trigger button)",
+    "✅ Live Neural Logs displaying cycle information",
+    "✅ Recent Thought Signatures showing fallback behavior",
+    "✅ System recovery after chaos injection (503 → 200 status codes)",
+    "✅ Self-healing executor.heal_system() function working correctly"
+  ],
+  "test_report_links": ["/app/backend_test.py"],
+  "success_percentage": "Backend: 85% (core functionality working, AI reasoning limited by quota), Frontend: 100% (all UI elements and integrations working)",
+  "updated_files": ["/app/backend_test.py"],
+  "action_item_for_main_agent": "Gemini API quota exceeded (20 requests/day limit). Consider upgrading API plan or implementing request throttling to enable full AI reasoning features including thinking level escalation and REPAIR signatures. Core autonomic repair functionality is working correctly.",
+  "should_call_test_agent_after_fix": "false",
+  "should_main_agent_test_itself": "true"
+}

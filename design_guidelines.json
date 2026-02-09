@@ -1,0 +1,127 @@
+{
+  "identity": {
+    "name": "Sentinel-X",
+    "role": "Autonomous AI Auditor",
+    "aesthetic": "Cyberpunk / Sci-Fi / Tactical HUD",
+    "tone": "Aggressive, Precise, Futuristic, Mysterious",
+    "audience": "Hackathon Judges (High Impact, Visual Storytelling)"
+  },
+  "typography": {
+    "primary_font": "Orbitron, sans-serif",
+    "secondary_font": "Rajdhani, sans-serif",
+    "mono_font": "JetBrains Mono, monospace",
+    "imports": [
+      "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap"
+    ],
+    "usage": {
+      "headings": "font-orbitron tracking-widest uppercase",
+      "subheadings": "font-rajdhani font-bold tracking-wide text-accent",
+      "body": "font-rajdhani text-lg tracking-normal",
+      "code": "font-mono text-sm text-green-400",
+      "terminal": "font-mono text-xs leading-tight"
+    }
+  },
+  "colors": {
+    "background": {
+      "base": "#030305",
+      "surface": "#0A0A0F",
+      "overlay": "rgba(10, 10, 15, 0.8)"
+    },
+    "accents": {
+      "primary": "#00F3FF", 
+      "secondary": "#FF00FF",
+      "success": "#00FF41",
+      "warning": "#FFB800",
+      "danger": "#FF2A2A",
+      "terminal_text": "#33FF00"
+    },
+    "gradients": {
+      "cyber_glow": "linear-gradient(180deg, rgba(0, 243, 255, 0) 0%, rgba(0, 243, 255, 0.1) 100%)",
+      "danger_glow": "linear-gradient(180deg, rgba(255, 42, 42, 0) 0%, rgba(255, 42, 42, 0.1) 100%)"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.1)",
+      "neon": "rgba(0, 243, 255, 0.5)"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid (High Density)",
+    "spacing": "Comfortable but Tactical (p-6, gap-6)",
+    "container_style": "Sharp edges, no rounded corners (rounded-none)",
+    "structure": {
+      "sidebar": "Fixed left, collapsible, HUD style borders",
+      "main": "Grid layout, dashboard widgets",
+      "terminal": "Fixed bottom or floating panel, always accessible"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary/10 border border-primary text-primary hover:bg-primary hover:text-black transition-all duration-200 uppercase tracking-widest font-orbitron text-xs clip-path-slant",
+      "danger": "bg-danger/10 border border-danger text-danger hover:bg-danger hover:text-black transition-all duration-200 uppercase tracking-widest font-orbitron text-xs clip-path-slant",
+      "ghost": "hover:bg-white/5 text-muted-foreground hover:text-white uppercase tracking-wider font-rajdhani"
+    },
+    "cards": {
+      "base": "bg-card/50 backdrop-blur-md border border-white/10 relative overflow-hidden group",
+      "hover_effect": "group-hover:border-primary/50 transition-colors duration-300",
+      "decoration": "Before/After pseudo-elements for 'corner brackets' or 'tech lines'"
+    },
+    "inputs": {
+      "style": "bg-black/50 border-white/20 focus:border-primary text-white font-mono placeholder:text-white/20 rounded-none"
+    },
+    "status_indicators": {
+      "level_1": "animate-pulse bg-blue-500 shadow-[0_0_10px_#3b82f6]",
+      "level_2": "animate-ping bg-purple-500 shadow-[0_0_15px_#a855f7]",
+      "level_3": "animate-bounce bg-red-500 shadow-[0_0_20px_#ef4444]"
+    }
+  },
+  "visual_enhancers": {
+    "scanlines": "pointer-events-none fixed inset-0 z-50 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[length:100%_2px,3px_100%] pointer-events-none",
+    "glitch_effect": "hover:animate-glitch",
+    "glass_panel": "backdrop-blur-xl bg-black/40 border border-white/10",
+    "neon_text": "drop-shadow-[0_0_5px_rgba(0,243,255,0.8)]"
+  },
+  "assets": {
+    "backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1688377051459-aebb99b42bff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBjaXR5JTIwbmlnaHQlMjBuZW9ufGVufDB8fHx8MTc3MDIxNDYxN3ww&ixlib=rb-4.1.0&q=85",
+        "category": "hero_bg",
+        "description": "Neon sign with Asian writing, cyberpunk vibe"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1644325349124-d1756b79dd42?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBkYXRhJTIwc3RyZWFtfGVufDB8fHx8MTc3MDIxNDYxOXww&ixlib=rb-4.1.0&q=85",
+        "category": "data_viz_bg",
+        "description": "Blue abstract digital lines"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1765410850244-b40909ac8f2e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBkYXRhJTIwc3RyZWFtfGVufDB8fHx8MTc3MDIxNDYxOXww&ixlib=rb-4.1.0&q=85",
+        "category": "glitch_texture",
+        "description": "Glitchy television screen static"
+      }
+    ],
+    "icons": "Use 'lucide-react' with 'stroke-1' for a thin, technical look. Prefer geometric icons (Square, Hexagon, Activity, Terminal)."
+  },
+  "instructions_to_main_agent": [
+    "1. IMPORT FONTS: Add the Google Fonts import link to the <head> of index.html or top of index.css immediately.",
+    "2. TAILWIND CONFIG: Update tailwind.config.js to include the custom colors (neon-blue, neon-pink, etc.) and font families (Orbitron, Rajdhani).",
+    "3. GLOBAL CSS: Add the 'scanlines' class to the body or a top-level wrapper div to give the entire app a CRT feel (optional toggle).",
+    "4. SHADCN OVERRIDES: Do not use default Shadcn radius. Set radius to '0px' in theme config. We want sharp, brutalist edges.",
+    "5. TERMINAL COMPONENT: Build a 'LiveTerminal' component that auto-scrolls and types out text effect. Use green monospace font.",
+    "6. CHAOS CONTROL: This should be a big, dangerous-looking button (Red/Pink) that triggers visual distortion (CSS filters) on the dashboard.",
+    "7. THOUGHT SIGNATURE: Use a vertical timeline or a graph visualization (Recharts) showing 'Thinking Levels' (1-3) over time.",
+    "8. DATA-TESTID: Ensure every interactive element has a data-testid attribute (e.g., 'chaos-btn', 'terminal-input')."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations.",
+    "Use 'sonner' for toasts."
+  ]
+}
