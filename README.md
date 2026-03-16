@@ -1,6 +1,6 @@
 # Sentinel-X: Autonomous AI Auditor 🛡️
 
-## 🏆 Gemini 3 Hackathon Submission
+
 **Sentinel-X** is a production-grade Autonomous AI Agent that acts as an Artificial Site Reliability Engineer (SRE). Powered by **Gemini 3**, it continuously monitors systems, reasons about anomalies, and autonomously heals critical failures without human intervention.
 
 ![Sentinel-X Dashboard](https://images.unsplash.com/photo-1688377051459-aebb99b42bff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBjaXR5JTIwbmlnaHQlMjBuZW9ufGVufDB8fHx8MTc3MDIxNDYxN3ww&ixlib=rb-4.1.0&q=85)
